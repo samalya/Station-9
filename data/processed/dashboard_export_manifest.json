@@ -1,0 +1,28 @@
+{
+  "source": "Carlos Aude's original teammate dashboard, Station 9.html",
+  "source_sha256": "fe0297d5f3d911966f9aaed2af6fe99d60c0445eb71c6f62188397703312ca36",
+  "eligible_candidates": 45317,
+  "excluded_from_ranking": "farther (restricted exit)",
+  "table_counts": {
+    "scores": 45318,
+    "months": 368,
+    "als": 24,
+    "summary": 105,
+    "penalty": 558,
+    "robust_overall": 8,
+    "exits": 36,
+    "segments": 440,
+    "growth": 40
+  },
+  "excluded_fields": [
+    "addresses",
+    "cells",
+    "roads",
+    "aid",
+    "outline",
+    "stations",
+    "blocks",
+    "contact"
+  ],
+  "note": "Model outputs exported from original dashboard; embedded numeric precision preserved. No raw incidence records are included."
+}

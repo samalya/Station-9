@@ -1,0 +1,6 @@
+location,minutes_saved,expected_calls_gaining_1min_rounded,expected_calls_gaining_2min_rounded,additional_als_calls_on_time
+Southern & McClintock,1638,714,254,148
+Apache & Price,1567,780,47,121
+"George, two-way exit",1355,548,316,118
+"Southern, just west of George",1346,545,352,
+Priest & University,990,482,68,74

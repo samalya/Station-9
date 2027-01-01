@@ -1,0 +1,25 @@
+TITLE
+Station 9: Where should Tempe build its ninth fire station? | A Helping Hand | Data4Good 2026
+
+DESCRIPTION
+If Tempe, Arizona adds a ninth fire station, where should it go? We used the city's 2025 emergency calls to compare possible locations by how much sooner help could arrive.
+
+Our recommendation: start at Southern Avenue and McClintock Drive.
+
+Team: A Helping Hand
+Carlos Aude and Samalya Thenuwara
+Data4Good 2026, Civic AI with Tempe
+
+Notes
+- Results are model estimates.
+- The 911 call is a dramatization.
+- The 5:12 arrival time near the end is seven minutes, less the average time our model saves near that house.
+- Dots on the maps show patterns, not exact addresses.
+
+Sources
+Data: City of Tempe, CC BY 4.0; U.S. Fire Administration, NFIRS
+Roads: © OpenStreetMap contributors, ODbL
+Station plans: City of Tempe, Fire Station Plan to 2040
+Aerial images: U.S. Geological Survey
+Footage: Pexels (Advancer Drones, Chris Flaten, Dan Yonan and others) and Mixkit
+CPR rate: American Heart Association

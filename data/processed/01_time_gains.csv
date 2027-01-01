@@ -1,0 +1,4 @@
+time_gained,expected_emergencies_rounded,average_per_day
+At least one minute,714,2.35
+One to just under two minutes,460,1.51
+Two minutes or more,254,0.84

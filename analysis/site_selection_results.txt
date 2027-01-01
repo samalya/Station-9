@@ -1,0 +1,22 @@
+Eligible street exits: 45317
+Total minutes saved: Southern & McClintock (1,638.43)
+Calls gaining >=1 minute: McClintock near Palmcroft (820.33)
+Calls gaining >=2 minutes: Southern, just west of George (351.85)
+Minutes saved on waits >=8 minutes: Southern & Price, east crossing (381.70)
+Total minutes saved in 2022–24: Southern & McClintock (6,641.02)
+Minutes saved if Station 3 stays: Baseline & Rural (1,685.55)
+Selected site: 27.31 hours, 714 calls >=1 min, 254 calls >=2 min.
+
+Sensitivity: busy-crew scenario, ranked among the tested sites
+reference : Southern & McClintock (1,943.95 minutes)
+east3 : Southern & McClintock (1,854.05 minutes)
+east5 : Apache & Price (1,802.97 minutes)
+delayed_move : Baseline & Rural (1,862.01 minutes)
+
+Historical comparison of McClintock and George (two-way exit)
+2022: 2,320.45 vs 2,201.52 minutes
+2023: 2,239.17 vs 2,164.74 minutes
+2024: 2,081.40 vs 1,893.02 minutes
+
+ALS: 1,057 late before, 909 late after, 148 additional on time (14.0% fewer late).
+PASS — candidate rankings, historical comparison, sensitivity and ALS results reproduced from model output tables.

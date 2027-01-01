@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="214" viewBox="0 0 1200 214" role="img" aria-label="RELEASE REVIEW">
+<rect width="1200" height="214" fill="#FAF5E9"/>
+<rect x="0" y="0" width="1200" height="34" fill="#101010"/>
+<text x="24" y="23" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="15" fill="#FAF5E9" letter-spacing="2.4">STATION 9 / DATA4GOOD 2026</text>
+<text x="1174" y="23" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="15" fill="#FAF5E9" letter-spacing="1.1">A HELPING HAND</text>
+<rect x="1000" y="34" width="200" height="180" fill="#F32D1B"/>
+<svg x="1000" y="34" width="200" height="180" viewBox="0 0 200 180" overflow="hidden"><text x="100" y="205" text-anchor="middle" font-family="Arial Black,Arial,Helvetica,sans-serif" font-size="240" font-weight="900" fill="#101010">9</text></svg>
+<circle cx="68" cy="102" r="40" fill="#101010"/>
+<text x="68" y="116" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="34" fill="#FAF5E9">9</text>
+<text x="128" y="123" font-family="Arial Black,Arial,Helvetica,sans-serif" font-weight="900" font-size="52" fill="#101010" letter-spacing="-2">RELEASE REVIEW</text>
+<text x="129" y="170" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="22" fill="#101010">Checks before sharing the work</text>
+<rect x="0" y="207" width="1000" height="7" fill="#F32D1B"/>
+</svg>

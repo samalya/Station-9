@@ -1,0 +1,6 @@
+metric,value,unit,period,source
+all_mapped_emergencies,15177,calls,2025-01 to 2025-10,Carlos teammate package
+matched_als_calls,7195,calls,2025-01 to 2025-10,Carlos teammate package
+candidate_street_exit_locations,45317,locations,2025-01 to 2025-10,Carlos teammate package
+observed_als_within_7min,82.2,percent,2025,City of Tempe; teammate package
+target_als_within_7min,90,percent,target,City of Tempe metric 1.01

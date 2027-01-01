@@ -1,0 +1,40 @@
+{
+  "checked_at_utc": "2026-12-31T17:08:23.559870+00:00",
+  "als_2025_rows": 10244,
+  "als_jan_oct_rows_by_dispatch_utc": 8575,
+  "nfirs_tempe_jan_oct_rows_before_exposure_geocode_filters": 21550,
+  "als_jan_oct_distinct_incident_numbers": 8575,
+  "nfirs_distinct_incident_numbers": 21550,
+  "intersection_distinct_normalized_numbers": 0,
+  "independent_timestamp_linkage": [
+    {
+      "tolerance_seconds_each_timestamp": 30,
+      "city_calls_with_candidate": 2703,
+      "ambiguous_city_calls": 26,
+      "greedy_one_to_one_matches": 2697
+    },
+    {
+      "tolerance_seconds_each_timestamp": 60,
+      "city_calls_with_candidate": 7140,
+      "ambiguous_city_calls": 197,
+      "greedy_one_to_one_matches": 7109
+    },
+    {
+      "tolerance_seconds_each_timestamp": 120,
+      "city_calls_with_candidate": 7829,
+      "ambiguous_city_calls": 699,
+      "greedy_one_to_one_matches": 7803
+    }
+  ],
+  "dispatch_to_arrival_row_rate": {
+    "valid_rows": 10243,
+    "within_7min_rows": 8420,
+    "within_7min_pct": 82.202
+  },
+  "notification_to_arrival_row_rate": {
+    "valid_rows": 10244,
+    "within_7min_rows": 9498,
+    "within_7min_pct": 92.718
+  },
+  "caution": "Live source audit, not original sample reproduction. Time origin, incident-number/date alignment, core geography, deduplication, exposure, geocoding and crew-specific decisions may differ from the original study."
+}
